@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="gu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gram Vikas Portal - નાનાસડા</title>
+  <style>
+    :root{
+      --primary:#1a73e8;
+      --accent:#0b7b3a;
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#555;
+      --radius:12px;
+      font-family: 'Noto Sans Gujarati', 'Noto Sans', Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    header{background:var(--card);box-shadow:0 2px 8px rgba(10,10,10,.06);position:sticky;top:0;z-index:50}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#4facfe);display:flex;align-items:center;justify-content:center;color:white;font-weight:800}
+    .brand h1{margin:0;font-size:1.2rem}
+    nav a{margin-left:12px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a:hover{color:var(--primary)}
+
+    .hero{background:linear-gradient(135deg,#e8f0fe, #ffffff);padding:42px 0;border-bottom:1px solid rgba(0,0,0,0.04)}
+    .hero-grid{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+    .hero h2{margin:0;font-size:1.8rem;color:var(--primary)}
+    .lead{color:var(--muted);margin-top:8px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--primary);color:white;text-decoration:none;font-weight:700}
+
+    .hero img{width:100%;max-width:500px;border-radius:12px;margin-top:20px}
+
+    .grid{display:grid;grid-template-columns:repeat(1,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 1px 4px rgba(10,10,10,.04)}
+    h3{margin-top:0;color:var(--primary)}
+    ul.scheme-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+    .scheme{border:1px solid rgba(0,0,0,0.04);padding:12px;border-radius:10px}
+    .scheme h4{margin:0 0 6px 0}
+    .muted{color:var(--muted);font-size:0.95rem}
+
+    form label{display:block;margin:8px 0 6px;font-weight:700}
+    input[type=text], input[type=tel], textarea, select{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd}
+    button{background:var(--primary);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+    .small{font-size:0.9rem;color:var(--muted)}
+
+    footer{padding:18px 0;text-align:center;color:var(--muted);font-size:0.95rem}
+
+    @media(min-width:800px){
+      .hero-grid{grid-template-columns:1fr 360px}
+      .grid{grid-template-columns:2fr 1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">ન</div>
+        <div>
+          <h1>Gram Vikas Portal - નાનાસડા</h1>
+          <div class="small muted">એકતા – સેવા – વિકાસ • ગામની જાહેર માહિતી અને સેવા કેન્દ્ર</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">મુખ્ય પેજ</a>
+        <a href="#schemes">યોજનાઓ</a>
+        <a href="#grievance">ફરિયાદ</a>
+        <a href="#notices">સૂચનાઓ</a>
+        <a href="#contact">સંપર્ક</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h2>સ્વાગત છે Gram Vikas Portal, નાનાસડા</h2>
+          <p class="lead">આ પોર્ટલ નાનાસડા ગામ માટે બનાવવામાં આવ્યો છે — અહીં તમને મળશે ગામના વિકાસ, યોજનાઓ, ફરિયાદ નોંધણી અને તાજી સૂચનાઓની માહિતી એક સ્થાન પર.</p>
+          <p><a class="btn" href="#schemes">યોજનાઓ જુઓ</a> <a class="btn" href="#grievance" style="background:#0b7b3a;margin-left:8px">ફરિયાદ નોંધાવો</a></p>
+          <p class="small muted">ગામ વિષે: મહાદેવનું મંદિર, મહાકાળી માતાજીનું મંદિર, બાલમંદિર, નાનાસડા અનુપમ પ્રાથમિક શાળા અને CSC સેન્ટર.</p>
+          <img src="/mnt/data/cebae960-3772-4804-88c8-38ac5a9eae83.png" alt="e-Gujarat Illustration" />
+        </div>
+        <aside class="card">
+          <h3>તાત્કાલિક સંપર્ક</h3>
+          <p>નરેશજી ઠાકોર — 9429173622</p>
+          <p>સરપંચ: ઠાકોર રાહુલકુમાર એન</p>
+          <p>સચિવ: પ્રજાપતિ રક્ષિતકુમાર કે</p>
+          <p>ફોન: 74348 91154</p>
+          <p>ઈમેઇલ: thakorrahul0415@gmail.com</p>
+          <p>સરનામું: નાનાસડા, ડેરીની સામે</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Remaining sections for schemes, grievance, notices, contact (same as previous code) -->
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="small muted">© <span id="year"></span> Gram Vikas Portal - નાનાસડા • એકતા – સેવા – વિકાસ</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
